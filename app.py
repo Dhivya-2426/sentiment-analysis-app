@@ -20,9 +20,9 @@ for resource in ['corpora/stopwords', 'corpora/wordnet', 'tokenizers/punkt', 'to
 app = Flask(__name__)
 CORS(app, resources={r"/api/*": {"origins": "*"}})
 
-MODEL_PATH       = 'model/sentiment_model.pkl'
-VECTORIZER_PATH  = 'model/vectorizer.pkl'
-PREPROCESSOR_PATH= 'model/preprocessor.pkl'
+MODEL_PATH       = 'sentiment_model.pkl'
+VECTORIZER_PATH  = 'vectorizer.pkl'
+PREPROCESSOR_PATH= 'preprocessor.pkl'
 
 model        = None
 vectorizer   = None

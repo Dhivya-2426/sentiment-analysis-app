@@ -34,10 +34,7 @@ def load_model():
     print("Checking model files...")
     print("="*50)
 
-    if not os.path.exists('model'):
-        print("❌ 'model' folder not found!")
-        print("➡️  Run: python train_model.py")
-        return False
+    print("Checking model files...")
 
     if not all([os.path.exists(MODEL_PATH),
                 os.path.exists(VECTORIZER_PATH),
